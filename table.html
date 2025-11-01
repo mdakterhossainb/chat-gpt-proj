@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>CSS Styled Table</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background: #f4f7fa;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                min-height: 100vh;
+            }
+
+            table {
+                border-collapse: collapse;
+                width: 70%;
+                background: #fff;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+                border-radius: 10px;
+                overflow: hidden;
+            }
+
+            thead {
+                background: #3498db;
+                color: white;
+            }
+
+            th,
+            td {
+                padding: 12px 15px;
+                text-align: center;
+            }
+
+            tr:nth-child(even) {
+                background: #f2f2f2;
+            }
+
+            tr:hover {
+                background: #d6eaf8;
+                transition: 0.3s;
+            }
+
+            th {
+                text-transform: uppercase;
+                letter-spacing: 1px;
+            }
+        </style>
+    </head>
+    <body>
+        <table>
+            <thead>
+                <tr>
+                    <th>Sl No</th>
+                    <th>Name</th>
+                    <th>Position</th>
+                    <th>Salary</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>John Doe</td>
+                    <td>Developer</td>
+                    <td>$5000</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Jane Smith</td>
+                    <td>Designer</td>
+                    <td>$4500</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Mark Wilson</td>
+                    <td>Manager</td>
+                    <td>$6000</td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>
